@@ -44,3 +44,13 @@ Leo Stanley S",ready
 2026-11-18,greenhouse,"Release Engineer, Salesforce",gitlab,"Bangalore, India",,2026-11-18,https://job-boards.greenhouse.io/gitlab/jobs/8730125002,35,"The candidate has only one year of experience, which does not meet the seniority requirements for a Senior Release Engineer role.",,skip
 2026-11-20,ashby,Storage Platform Engineer,supabase,"Remote, Global",,2026-11-19,https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e,25,"The role requires 7+ years of software engineering experience in storage systems and NVMe-oF, whereas the candidate has only about 1 year of experience.",,skip
 2026-11-24,weworkremotely,Site Reliability Engineer,"Gusto, Inc.",Anywhere in the World,,"Mon, 23 Nov 2026 18:31:31 +0000",https://weworkremotely.com/remote-jobs/gusto-inc-site-reliability-engineer,25,"The candidate has only 1 year of experience, whereas the job requires 8+ years of relevant industry experience.",,skip
+2026-11-27,weworkremotely,Cloud Platform Engineer,GitLab,Anywhere in the World,,"Thu, 26 Nov 2026 18:33:16 +0000",https://weworkremotely.com/remote-jobs/gitlab-cloud-platform-engineer,72,"Leo matches key stack requirements like Kubernetes, Terraform, AWS, Bash, and observability tools for a remote role, though he has only one year of experience and lacks explicit Argo CD experience.","Dear Hiring Team,
+
+I am excited to apply for the Cloud Platform Engineer role at GitLab. As a DevOps Engineer with experience building secure, scalable infrastructure, I bring strong skills in Kubernetes, Terraform, AWS, and CI/CD automation.
+
+In my role at Top Fresher Pvt Ltd, I built a centralized CI/CD platform featuring 15+ reusable workflows that achieved 90% code reuse. I also designed dynamic preview environments with automated DNS, SSL, and cleanup policies, which reduced cloud costs by 65%. Additionally, I provisioned and managed Kubernetes clusters across environments while securing cloud networking using VPCs, Load Balancers, WireGuard VPN, Vault, and Keycloak for centralized authentication and secrets management.
+
+I am eager to contribute my hands-on automation expertise, troubleshooting skills, and focus on platform reliability to the Runway team at GitLab.
+
+Sincerely,
+Leo Stanley S",ready
